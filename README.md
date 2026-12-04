@@ -6,3 +6,5 @@ Typo fix: teh -> the.
 Second line to force a fresh evaluation.
 Third line: stage check.
 Fourth line: stale-approval probe.
+
+Fifth pass: fresh revision for the approval-arming probe.
